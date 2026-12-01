@@ -1,0 +1,71 @@
+controller:
+  adapter:
+    type: http-server
+    port: ${env.PORT | 8080}
+    base_path: /api
+  webui:
+    driver: gradio
+    port: ${env.SERVER_PORT | 8081}
+
+workflows:
+  - id: generate-int8
+    title: MiniMax-H3-Image Text-to-Image (int8)
+    description: Generate a detailed photoreal image of about 16 megapixels from an English scene description using MiniMax-H3-Image.
+    job:
+      component: minimax-h3-image-int8
+      action: generate
+      input: ${input}
+      output: ${output}
+
+    output: ${jobs.__job__.output}
+
+  - id: compose-int8
+    title: MiniMax-H3-Image Multi-Reference Edit (int8)
+    description: Combine or edit reference images, addressed as Picture 1, Picture 2 and so on, into one image using MiniMax-H3-Image.
+    job:
+      component: minimax-h3-image-int8
+      action: compose
+      input: ${input}
+      output: ${output}
+
+    output: ${jobs.__job__.output}
+
+components:
+  - id: minimax-h3-image-int8
+    type: model
+    task: image-generation
+    driver: custom
+    family: minimax-h3
+    model:
+      provider: huggingface
+      repository: MiniMaxAI/MiniMax-H3-Image
+      allow_patterns: [ "model_index.json", "modular_model_index.json", "scheduler/*", "transformer_diffusers/*", "text_encoder/*", "tokenizer/*", "processor/*", "vae_diffusers/*" ]
+    device: cuda
+    quantization: int8
+    cpu_offload: false
+    max_concurrent_count: 1
+    runtime:
+      type: virtualenv
+      driver: python
+      path: .venv/minimax-h3-image-int8
+    actions:
+      - id: generate
+        method: generate
+        prompt: ${input.prompt}
+        seed: ${input.seed as integer}
+        width: ${input.width as integer | 4096}
+        height: ${input.height as integer | 4096}
+        params:
+          min_generation_area: ${input.min_generation_area as integer | 4194304}
+        output: ${result as image/png}
+
+      - id: compose
+        method: edit
+        image: ${input.image as image[]}
+        prompt: ${input.prompt}
+        seed: ${input.seed as integer}
+        width: ${input.width as integer | 4096}
+        height: ${input.height as integer | 4096}
+        params:
+          min_generation_area: ${input.min_generation_area as integer | 4194304}
+        output: ${result as image/png}
