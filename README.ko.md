@@ -72,21 +72,21 @@ DGX Spark 기기에서 측정했습니다. RTF와 호출당 초는 다른 GPU �
 | :---: | --- | --- |
 | DGX Spark | 587 | 101879(VRAM) |
 
-![참조 이미지 여러 장으로 합성(참조 이미지)](docs/images/multi-reference-edit-phone-booth-dark-haired-references.jpg)
-
 ![참조 이미지 여러 장으로 합성](docs/images/multi-reference-edit-phone-booth-dark-haired.jpg)
+
+![참조 이미지 여러 장으로 합성(참조 이미지)](docs/images/multi-reference-edit-phone-booth-dark-haired-references.jpg)
 
 > Use only the dark-haired woman from &lt;Picture 1&gt;, keeping her face, pale skin and choppy layered dark hair exactly as in &lt;Picture 1&gt;, but dress her in a new street school outfit: the crisp white collared shirt from &lt;Picture 7&gt; with the navy striped tie from &lt;Picture 13&gt;, the cream cable-knit vest from &lt;Picture 6&gt; over it, the oversized charcoal blazer from &lt;Picture 5&gt; worn open on top, the navy plaid pleated midi skirt from &lt;Picture 8&gt;, the black knee socks from &lt;Picture 9&gt;, the black low-top sneakers from &lt;Picture 10&gt;, the plain black baseball cap from &lt;Picture 11&gt; and the small black crossbody bag from &lt;Picture 12&gt; across her body. She stands in the open door of the red telephone box from &lt;Picture 2&gt; on the city street from &lt;Picture 3&gt;, in the same pose as the woman in &lt;Picture 14&gt;: standing in the doorway, holding the black payphone receiver from &lt;Picture 4&gt; to her ear with one hand, the other hand tucked in her blazer pocket. Soft flat overcast daylight like &lt;Picture 15&gt;, muted greys with only the reds kept strongly saturated like &lt;Picture 16&gt;, eye-level, vertical framing, natural phone photo.
 
-![참조 이미지 여러 장으로 합성(참조 이미지)](docs/images/multi-reference-edit-subway-both-references.jpg)
-
 ![참조 이미지 여러 장으로 합성](docs/images/multi-reference-edit-subway-both.jpg)
+
+![참조 이미지 여러 장으로 합성(참조 이미지)](docs/images/multi-reference-edit-subway-both-references.jpg)
 
 > Use both women from &lt;Picture 1&gt;, keeping their faces, facial expressions, pale skin and hair exactly as in &lt;Picture 1&gt;: the blonde woman with long wavy bleached platinum blonde hair and the dark-haired woman with choppy layered dark hair. Both women are adults in their mid-twenties. Dress them in new street school outfits, both wearing the white shirt from &lt;Picture 5&gt;: the blonde woman wears the red tie from &lt;Picture 6&gt;, the oversized grey knit cardigan from &lt;Picture 4&gt;, the black pleated midi skirt from &lt;Picture 7&gt; and the black platform sneakers from &lt;Picture 8&gt;; the dark-haired woman wears the striped tie from &lt;Picture 10&gt;, the navy hooded duffle coat from &lt;Picture 9&gt;, the grey plaid pleated mini skirt from &lt;Picture 11&gt;, the black opaque tights from &lt;Picture 12&gt; and the black loafers from &lt;Picture 13&gt;. Inside the silver subway car from &lt;Picture 2&gt;, posed like the two people in &lt;Picture 14&gt;: the dark-haired woman in the duffle coat is the one sitting on the pale blue bench from &lt;Picture 3&gt;, looking up; the blonde woman in the grey cardigan is the one standing close in front of her with one hand resting on her shoulder, looking down at her. Flat mixed light from the ceiling fluorescent tubes and grey daylight through the windows as in &lt;Picture 15&gt;, soft shadows, with the casual smartphone snapshot look of &lt;Picture 16&gt;: slightly greenish fluorescent cast, mild digital noise, unedited colours, eye-level, vertical framing.
 
-![참조 이미지 여러 장으로 합성(참조 이미지)](docs/images/multi-reference-edit-wardrobe-blonde-references.jpg)
-
 ![참조 이미지 여러 장으로 합성](docs/images/multi-reference-edit-wardrobe-blonde.jpg)
+
+![참조 이미지 여러 장으로 합성(참조 이미지)](docs/images/multi-reference-edit-wardrobe-blonde-references.jpg)
 
 > Use only the blonde woman from &lt;Picture 1&gt;, keeping her face, pale skin and long wavy bleached platinum blonde hair exactly as in &lt;Picture 1&gt;, but dress her in a new street school outfit: the loose white button-up shirt from &lt;Picture 6&gt; with the collar open and the burgundy striped tie from &lt;Picture 7&gt; knotted loosely, the oversized navy knit vest from &lt;Picture 5&gt; over it, the grey pleated mini skirt from &lt;Picture 8&gt;, the white crew socks from &lt;Picture 9&gt;, the chunky black loafers from &lt;Picture 10&gt; and the grey zip-up hoodie from &lt;Picture 11&gt; draped over her shoulders, with the black wired headphones from &lt;Picture 13&gt; around her neck and the black nylon backpack from &lt;Picture 12&gt; on the floor beside her. She sits on the floor inside the open dark walnut wardrobe from &lt;Picture 2&gt;, in the same pose as the woman in &lt;Picture 14&gt;: her back leaning against the side panel, both knees drawn up loosely and tilted to one side, one arm resting on her knees. Clothes hang on the rail above her head, the dark red suitcase from &lt;Picture 3&gt; stands behind her and the folded patterned blanket from &lt;Picture 4&gt; lies under her. Lit by a direct on-camera flash like &lt;Picture 15&gt;, with the warm amber walnut tones of &lt;Picture 16&gt;, hard shadows inside the wardrobe, square framing, candid snapshot.
 
